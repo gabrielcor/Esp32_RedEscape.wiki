@@ -3,17 +3,17 @@
   <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki">Home</a></li>
   <li>Video Displays
     <ul>
-      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wikiCreating-a-full-screen-in-game-display">Full-screen video display</a></li>
-      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wikiGame-Timer-and-Clue-Display">Game Timer and Clue Delivery Display</a></li>
-      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wikiVideo-Display">Triggering Video Displays</a></li>
-      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wikiVideo-Overlay-(and-Video-Background)">Video Overlays</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Creating-a-full-screen-in-game-display">Full-screen video display</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Game-Timer-and-Clue-Display">Game Timer and Clue Delivery Display</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Video-Display">Triggering Video Displays</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Video-Overlay-(and-Video-Background)">Video Overlays</a></li>
     </ul>
   </li>
   <li>Sound and Lighting
     <ul>
-      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wikiControlling-DMX-Devices">DMX lighting</a></li>
-      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wikiPlaying-Sound-Effects">Playing in-game SFX</a></li>
-      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wikiDynamic-Text-To-Speech">Dynamic text-to-speech</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Controlling-DMX-Devices">DMX lighting</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Playing-Sound-Effects">Playing in-game SFX</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Dynamic-Text-To-Speech">Dynamic text-to-speech</a></li>
     </ul>
   </li>
   <li>Events
@@ -31,8 +31,8 @@
   </li>
   <li>Interfacing with External Devices
     <ul>
-<li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wikiSimple-Arduino-USB-Serial-Example">Simple-Arduino-USB-Serial-Example</a></li>
-      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wikiMaking-an-HTTP-Request">Making an HTTP GET Request</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Simple-Arduino-USB-Serial-Example">Simple-Arduino-USB-Serial-Example</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Making-an-HTTP-Request">Making an HTTP GET Request</a></li>
     </ul>
   </li>
 </ul>
