@@ -1,6 +1,11 @@
 <p><img src="https://github.com/playfultechnology/node-redscape/blob/master/Documentation/node-redscape_logo.png" alt="Node-REDscape logo"></p>
 <ul>
   <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki">Home</a></li>
+  <li>Startup
+    <ul>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Startup">Startup</a></li>
+    </ul>
+  </li>
   <li>Video Displays
     <ul>
       <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Creating-a-full-screen-in-game-display">Full-screen video display</a></li>
