@@ -4,6 +4,7 @@
   <li>Startup
     <ul>
       <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/Startup">Startup</a></li>
+      <li><a href="https://github.com/gabrielcor/Esp32_RedEscape/wiki/How-To-Add-a-New-Sensor-Template">Add new Sensor Template</a></li>
     </ul>
   </li>
   <li>Video Displays
